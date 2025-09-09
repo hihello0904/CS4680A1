@@ -6,6 +6,8 @@ from sklearn.pipeline import Pipeline
 from sklearn.linear_model import LinearRegression, Ridge
 from sklearn.metrics import mean_squared_error, mean_absolute_error, r2_score
 
+# Andy Quach CS4680 A1
+
 # Load insurance dataset
 df = pd.read_csv("insurance.csv")
 
